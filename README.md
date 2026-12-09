@@ -1,1 +1,1 @@
-# StudyMind-AI-
+# StudyMind-AI
